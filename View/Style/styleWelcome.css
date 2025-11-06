@@ -1,0 +1,54 @@
+html{
+    height: 100%;
+}
+
+body{
+    font: normal 20px Arial;
+    background: rgba(100, 28, 60, 0.1);
+    background: linear-gradient(90deg, rgba(100, 28, 60, 1) 1%, rgba(39, 13, 89, 1) 50%, rgba(7, 1, 26, 1) 100%);
+    color: white;
+}
+
+.container{
+    text-align: center;
+    display: block;
+    top: 50%;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.title_circle{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.circle{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.nextPage{
+    position: absolute;
+    top: 90%;
+    transform: translate(100%);
+    cursor: pointer;
+    color: #c9c7ff;
+    color: linear-gradient(90deg,rgba(201, 199, 255, 1) 0%, rgba(147, 147, 237, 1) 43%, rgba(0, 212, 255, 1) 100%);
+}
+
+.nextPage a {
+    text-decoration: none;
+}
+

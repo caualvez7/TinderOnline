@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tinder Web</title>
+    <link rel="stylesheet" href="./Style/styleRegister.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header>
+        <div class="arrow_back">
+            <img src="./images/ArrowBack.png" alt="ArrowBack">
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="TextProfile">
+            <h2>Profile Details</h2>
+            <span>Fill up the following details</span>
+        </div>
+
+        <div class="picture_user">
+            <img src="./images/PictureUser.png" alt="PictureUser">
+        </div>
+
+        <div class="form_register">
+            <form>
+                <label id="fName" for="firstName">First Name</label><br/>
+                <input type="text" name="firstName" id="firstname"><br/>
+
+                <input type="text" name="lastName" id="lastName" placeholder="Last Name"><br/>                
+                <input class="Dob" type="text" name="DOB" id="DOB" placeholder="DD/MM/AAAA"><br/>
+
+                <select name="optionsGender" id="Genders"> 
+                    <option value="">Select you preference</option>
+                    <option value="Masculine">Masculine</option>
+                    <option value="Female">Female</option>
+                </select>
+            </form>
+            
+            <div class="btn_next">
+                <button onclick="window.location.href = '/login'">Continue</button>
+            </div>
+        </div>
+        
+    </main>
+    <script src="./Register.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+body{
+    background: #07011A;
+    background: radial-gradient(circle, rgba(7, 1, 26, 1) 0%, rgba(7, 1, 26, 1) 7%, rgba(7, 1, 26, 1) 100%);
+}
+
+.container{
+    color: white;
+    top: 50%;
+    display: block;
+    text-align: center;
+}
+
+.TextProfile{
+    font-family: Lexend;
+    padding: 0;
+    margin: 0;
+    line-height: 0.5;
+}
+
+.picture_user{
+    margin: 24px;
+}
+
+.form_register{
+    line-height: 1.5;
+}
+
+label{
+    margin-right: 38vh;
+}
+
+input{
+    margin-bottom: 1rem;
+    border-radius: 36px;
+    width: 48vh;
+    height: 5vh;
+    border-color: rgba(197, 62, 141, 0.99);
+    border-width: 2px;
+    background-color: rgba(3, 0, 12, 1);
+    color: white;
+}
+
+select{
+    width: 48vh;
+    height: 5vh;
+    border-radius: 36px;
+    border-color: rgba(197, 62, 141, 0.99);
+    background-color: rgba(3, 0, 12, 1);
+    color: white;
+    border-width: 2px;
+    padding: 3px;
+}
+
+
+.btn_next button{
+    margin: 2rem;
+    width: 22vh;
+    height: 40px;
+    border-radius: 16px;
+    background: rgba(197, 62, 141, 0.99);
+    background: radial-gradient(circle, rgba(197, 62, 141, 1) 0%, rgba(138, 82, 243, 1) 100%);
+    border: none;
+    color: white;
+}
+
+
+
